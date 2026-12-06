@@ -1,0 +1,20 @@
+{
+  "name": "mailosaur",
+  "package": "mailosaur",
+  "version": "1.0.0",
+  "title": "مكتبة mailosaur — مكتبة mailosaur للغة APL للغة APL",
+  "description": "مكتبة mailosaur للغة APL. كلمات عربية للغة APL تلف حزمة mailosaur.",
+  "entry": "mailosaur_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mailosaur"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mailosaur"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mailosaur"
+}

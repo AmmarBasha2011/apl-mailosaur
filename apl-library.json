@@ -3,7 +3,7 @@
  "package": "mailosaur",
  "version": "1.0.0",
  "title": "مكتبة mailosaur للغة APL",
- "description": "مكتبة mailosaur للغة APL. كلمات عربية للغة APL تلف حزمة mailosaur.",
+ "description": "اختبار البريد والرسائل النصية عبر Mailosaur بأسماء عربية: المرفقات ومعايناتها.",
  "entry": "mailosaur_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
